@@ -174,14 +174,6 @@ java  -cp . bitTorrents.BitTorrentTest
 
 Expected output: **46 passed, 0 failed**
 
-## Team Contribution
-
-- **Srinivas Koushik Kondubhatla** — Protocol definition, multithreading management, file transfer
-- **Shruti Shivani** — Config parsing (`Common.cfg` / `PeerInfo.cfg`), logger configuration
-- **Ayesha Naikodi** — Connection establishment, neighbour management
-
-Equal contribution in debugging.
-
 ## Brief Description
 
 Every peer follows these steps:
